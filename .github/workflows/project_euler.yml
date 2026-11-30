@@ -1,7 +1,7 @@
 on:
   push:
     branches:
-      - master
+      - sub
   workflow_dispatch:
 
 name: "Project Euler"

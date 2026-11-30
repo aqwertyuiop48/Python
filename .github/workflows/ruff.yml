@@ -3,10 +3,10 @@ name: ruff
 on:
   push:
     branches:
-      - master
+      - sub
   pull_request:
     branches:
-      - master
+      - sub
   workflow_dispatch:
 
 jobs:
