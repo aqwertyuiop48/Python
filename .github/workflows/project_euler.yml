@@ -8,7 +8,7 @@ name: "Project Euler"
 
 jobs:
   project-euler:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - run:
           sudo apt-get update && sudo apt-get install -y libtiff5-dev libjpeg8-dev libopenjp2-7-dev
@@ -26,7 +26,7 @@ jobs:
       - run: uv sync --group=euler-validate --group=test
       - run: uv run pytest --doctest-modules --cov-report=term-missing:skip-covered --cov=project_euler/ project_euler/
   validate-solutions:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - run:
           sudo apt-get update && sudo apt-get install -y libtiff5-dev libjpeg8-dev libopenjp2-7-dev
